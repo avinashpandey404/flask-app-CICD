@@ -9,6 +9,10 @@ The main goal of this project was to automate the application build and deployme
 This automation reduced manual deployment effort, improved deployment consistency, and accelerated software delivery.
 
 ---
+# 🏗️ CI/CD Pipeline Architecture
+
+![CI/CD Pipeline](https://github.com/avinashpandey404/flask-app-CICD/blob/main/CICD%20pipeline.png)
+
 
 # 🏗️ Architecture
 
